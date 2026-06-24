@@ -1,0 +1,81 @@
+{
+  "name": "asciium",
+  "version": "0.1.0",
+  "description": "Premium ASCII terminal UI components for React + Tailwind CSS. Build retro-futurist, monochrome interfaces.",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "sideEffects": [
+    "*.css"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    },
+    "./styles": "./dist/ascii.css",
+    "./plugin": {
+      "types": "./dist/plugin.d.ts",
+      "import": "./dist/plugin.mjs",
+      "require": "./dist/plugin.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup && tailwindcss -i src/styles/ascii.css -o dist/ascii.css --minify",
+    "build:css": "tailwindcss -i src/styles/ascii.css -o dist/ascii.css --minify",
+    "dev": "tsup --watch",
+    "dev:demo": "vite",
+    "lint": "eslint src --ext .ts,.tsx",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build",
+    "size": "npm pack --dry-run 2>&1"
+  },
+  "keywords": [
+    "tailwind",
+    "tailwindcss",
+    "ascii",
+    "ascii-art",
+    "terminal",
+    "retro",
+    "ui",
+    "components",
+    "hacker",
+    "cli",
+    "monospace"
+  ],
+  "author": "Sergio Lazaro",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/srsergio/asciium.git"
+  },
+  "bugs": {
+    "url": "https://github.com/srsergio/asciium/issues"
+  },
+  "homepage": "https://github.com/srsergio/asciium#readme",
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0",
+    "tailwindcss": ">=4.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.1",
+    "@tailwindcss/vite": "^4.3.1",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.3",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "tailwindcss": "^4.3.1",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "vite": "^8.1.0"
+  }
+}

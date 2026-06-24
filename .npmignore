@@ -1,0 +1,28 @@
+# Source code
+src/
+demo/
+tools/
+
+# Config files
+*.config.ts
+vite.config.ts
+tsconfig.json
+
+# Lock files
+bun.lock
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Dev/CI
+.git/
+.gitignore
+.github/
+.agents/
+.vscode/
+.idea/
+.DS_Store
+*.tgz
+
+# Misc
+node_modules/
