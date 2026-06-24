@@ -1,6 +1,6 @@
 {
   "name": "asciium",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Premium ASCII terminal UI components for React + Tailwind CSS. Build retro-futurist, monochrome interfaces.",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
