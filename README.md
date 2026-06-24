@@ -1,7 +1,7 @@
 # asciium
 
 [![npm version](https://img.shields.io/npm/v/asciium.svg)](https://www.npmjs.com/package/asciium)
-[![license](https://img.shields.io/npm/l/asciium.svg)](https://github.com/srsergio/asciium/blob/main/LICENSE)
+[![license](https://img.shields.io/npm/l/asciium.svg)](https://github.com/srsergi0/asciium/blob/main/LICENSE)
 [![bundle size](https://img.shields.io/bundlephobia/minzip/asciium)](https://bundlephobia.com/package/asciium)
 
 Premium monochrome terminal UI system for React + Tailwind CSS.

@@ -51,12 +51,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/srsergio/asciium.git"
+    "url": "https://github.com/srsergi0/asciium.git"
   },
   "bugs": {
-    "url": "https://github.com/srsergio/asciium/issues"
+    "url": "https://github.com/srsergi0/asciium/issues"
   },
-  "homepage": "https://github.com/srsergio/asciium#readme",
+  "homepage": "https://github.com/srsergi0/asciium#readme",
   "engines": {
     "node": ">=18"
   },
